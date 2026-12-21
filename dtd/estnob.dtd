@@ -1,37 +1,65 @@
-<!ELEMENT e ( lg, mg* ) >
+<!-- Dictionary root -->
+<!ELEMENT r (lics?, e+, xhtml:script?)>
+<!ATTLIST r
+    xml:lang (est) #IMPLIED
+    id (estnob) #IMPLIED
+>
 
-<!ELEMENT lg ( l ) >
+<!-- Header with license, references, and source notes -->
+<!ELEMENT lics (lic, ref*, sourcenote*)>
+<!ATTLIST lics
+    xml:space (default | preserve) 'preserve'
+>
 
-<!ELEMENT l ( #PCDATA ) >
-<!ATTLIST l comment CDATA #IMPLIED >
-<!ATTLIST l pos ( A | AN | Adp | Adv | ABBR | ACR | CC | CS | Det | Interj | N | Num | Phrase | Po | Pr | Pref | Pron | V ) #IMPLIED >
-<!ATTLIST l pref ( eel | kaug | kiir | sund | ühis ) #IMPLIED >
-<!ATTLIST l status ( ErrLex ) #IMPLIED >
-<!ATTLIST l hom (1|2|3|4 ) #IMPLIED >
-
-
-<!ELEMENT lics (lic, ref*, sourcenote*) >
-<!ATTLIST lics xml:space (default|preserve) 'preserve'>
-
+<!-- License text -->
 <!ELEMENT lic (#PCDATA|a)*>
-<!ATTLIST lic xml:lang ( en | nno ) #IMPLIED >
+<!ATTLIST lic
+    xml:lang (en | nno) #IMPLIED
+>
 
-<!ELEMENT ref (#PCDATA|a|i)*>
-<!ELEMENT sourcenote (#PCDATA|a)*>
+<!-- Link text -->
 <!ELEMENT a (#PCDATA)>
 
-<!ELEMENT mg ( tg ) >
+<!-- Reference in the header -->
+<!ELEMENT ref (#PCDATA|a|i)*>
 
-<!ELEMENT r (lics?, e+, xhtml:script?) >
-<!ATTLIST r xml:lang (est) #IMPLIED>
-<!ATTLIST r id (estnob) #IMPLIED>
+<!-- Note about a dictionary source -->
+<!ELEMENT sourcenote (#PCDATA|a)*>
 
-<!ELEMENT xhtml:script ( #PCDATA ) >
+<!-- Dictionary entry -->
+<!ELEMENT e (lg, mg*)>
 
-<!ELEMENT tg ( t?, xg* ) >
-<!ELEMENT t ( #PCDATA ) >
+<!-- Lemma group -->
+<!ELEMENT lg (l)>
 
-<!ELEMENT x ( #PCDATA ) >
-<!ELEMENT xg ( x, xt ) >
-<!ELEMENT xt ( #PCDATA ) >
+<!-- Lemma -->
+<!ELEMENT l (#PCDATA)>
+<!ATTLIST l
+    comment CDATA #IMPLIED
+    pos (A | AN | Adp | Adv | ABBR | ACR | CC | CS | Det | Interj | N | Num | Phrase |
+         Po | Pr | Pref | Pron | V) #IMPLIED
+    pref (eel | kaug | kiir | sund | ühis) #IMPLIED
+    status (ErrLex) #IMPLIED
+    hid (1 | 2 | 3 | 4) #IMPLIED
+>
 
+<!-- Meaning group -->
+<!ELEMENT mg (tg)>
+
+<!-- Translation group -->
+<!ELEMENT tg (t?, xg*)>
+
+<!-- Translation -->
+<!ELEMENT t (#PCDATA)>
+
+<!-- Example group -->
+<!ELEMENT xg (x, xt)>
+
+<!-- Example in the source language -->
+<!ELEMENT x (#PCDATA)>
+
+<!-- Example translation -->
+<!ELEMENT xt (#PCDATA)>
+
+<!-- XHTML script for displaying the dictionary -->
+<!ELEMENT xhtml:script (#PCDATA)>
