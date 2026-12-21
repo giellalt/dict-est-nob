@@ -269,7 +269,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">aaria_1</l>
+      <l pos="N" hom="1">aaria</l>
     </lg>
     <mg>
       <tg>
@@ -279,7 +279,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">aaria_2</l>
+      <l pos="A" hom="2">aaria</l>
     </lg>
     <mg>
       <tg>
@@ -736,7 +736,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">abi_1</l>
+      <l pos="N" hom="1">abi</l>
     </lg>
     <mg>
       <tg>
@@ -784,7 +784,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>abi-_2</l>
+      <l hom="2">abi-</l>
     </lg>
     <mg>
       <tg>
@@ -2006,7 +2006,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>aga_1</l>
+      <l hom="1">aga</l>
     </lg>
     <mg>
       <tg>
@@ -2021,7 +2021,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>aga_2</l>
+      <l hom="2">aga</l>
     </lg>
     <mg>
       <tg>
@@ -3678,7 +3678,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">aju_1</l>
+      <l pos="N" hom="1">aju</l>
     </lg>
     <mg>
       <tg>
@@ -3692,7 +3692,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">aju_2</l>
+      <l pos="N" hom="2">aju</l>
     </lg>
     <mg>
       <tg>
@@ -5434,7 +5434,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Adv">all_1</l>
+      <l pos="Adv" hom="1">all</l>
     </lg>
     <mg>
       <tg>
@@ -5448,7 +5448,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>all_2</l>
+      <l hom="2">all</l>
     </lg>
     <mg>
       <tg>
@@ -5462,7 +5462,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Adv">alla_1</l>
+      <l pos="Adv" hom="1">alla</l>
     </lg>
     <mg>
       <tg>
@@ -5504,7 +5504,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>alla_2</l>
+      <l hom="2">alla</l>
     </lg>
     <mg>
       <tg>
@@ -5522,7 +5522,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>alla_3</l>
+      <l hom="3">alla</l>
     </lg>
     <mg>
       <tg>
@@ -6043,7 +6043,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Adv">alt_1</l>
+      <l pos="Adv" hom="1">alt</l>
     </lg>
     <mg>
       <tg>
@@ -6070,7 +6070,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>alt_2</l>
+      <l hom="2">alt</l>
     </lg>
     <mg>
       <tg>
@@ -6092,7 +6092,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Adv">alt_3</l>
+      <l pos="Adv" hom="3">alt</l>
     </lg>
     <mg>
       <tg>
@@ -8375,7 +8375,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">arm_1</l>
+      <l pos="N" hom="1">arm</l>
     </lg>
     <mg>
       <tg>
@@ -8389,7 +8389,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">arm_2</l>
+      <l pos="N" hom="2">arm</l>
     </lg>
     <mg>
       <tg>
@@ -18685,7 +18685,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">ehe_1</l>
+      <l pos="AN" hom="1">ehe</l>
     </lg>
     <mg>
       <tg>
@@ -18695,7 +18695,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">ehe_2</l>
+      <l pos="AN" hom="2">ehe</l>
     </lg>
     <mg>
       <tg>
@@ -21402,7 +21402,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">enam_1</l>
+      <l pos="AN" hom="1">enam</l>
     </lg>
     <mg>
       <tg>
@@ -21425,7 +21425,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Adv">enam_2</l>
+      <l pos="Adv" hom="2">enam</l>
     </lg>
     <mg>
       <tg>
@@ -21963,7 +21963,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">enne_1</l>
+      <l pos="N" hom="1">enne</l>
     </lg>
     <mg>
       <tg>
@@ -21978,7 +21978,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>enne_2</l>
+      <l hom="2">enne</l>
     </lg>
     <mg>
       <tg>
@@ -24200,7 +24200,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">etikett_1</l>
+      <l pos="N" hom="1">etikett</l>
     </lg>
     <mg>
       <tg>
@@ -24210,7 +24210,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">etikett_2</l>
+      <l pos="N" hom="2">etikett</l>
     </lg>
     <mg>
       <tg>
@@ -26611,7 +26611,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">graafik_1</l>
+      <l pos="N" hom="1">graafik</l>
     </lg>
     <mg>
       <tg>
@@ -26635,7 +26635,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">graafik_2</l>
+      <l pos="N" hom="2">graafik</l>
     </lg>
     <mg>
       <tg>
@@ -27230,7 +27230,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">haare_1</l>
+      <l pos="N" hom="1">haare</l>
     </lg>
     <mg>
       <tg>
@@ -27253,7 +27253,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">haare_2</l>
+      <l pos="N" hom="2">haare</l>
     </lg>
     <mg>
       <tg>
@@ -27954,7 +27954,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">hakk_1</l>
+      <l pos="N" hom="1">hakk</l>
     </lg>
     <mg>
       <tg>
@@ -27964,7 +27964,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">hakk_2</l>
+      <l pos="AN" hom="2">hakk</l>
     </lg>
     <mg>
       <tg>
@@ -28320,7 +28320,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">hall_1</l>
+      <l pos="N" hom="1">hall</l>
     </lg>
     <mg>
       <tg>
@@ -28334,7 +28334,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">hall_2</l>
+      <l pos="N" hom="2">hall</l>
     </lg>
     <mg>
       <tg>
@@ -28344,7 +28344,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">hall_3</l>
+      <l pos="A" hom="3">hall</l>
     </lg>
     <mg>
       <tg>
@@ -28759,7 +28759,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">hang_1</l>
+      <l pos="N" hom="1">hang</l>
     </lg>
     <mg>
       <tg>
@@ -28769,7 +28769,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">hang_2</l>
+      <l pos="AN" hom="2">hang</l>
     </lg>
     <mg>
       <tg>
@@ -29132,7 +29132,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">hari_1</l>
+      <l pos="AN" hom="1">hari</l>
     </lg>
     <mg>
       <tg>
@@ -29147,7 +29147,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">hari_2</l>
+      <l pos="N" hom="2">hari</l>
     </lg>
     <mg>
       <tg>
@@ -32059,7 +32059,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">hing_1</l>
+      <l pos="AN" hom="1">hing</l>
     </lg>
     <mg>
       <tg>
@@ -32125,7 +32125,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">hing_2</l>
+      <l pos="AN" hom="2">hing</l>
     </lg>
     <mg>
       <tg>
@@ -36333,7 +36333,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">hüva_1</l>
+      <l pos="A" hom="1">hüva</l>
     </lg>
     <mg>
       <tg>
@@ -36347,7 +36347,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>hüva_2</l>
+      <l hom="2">hüva</l>
     </lg>
     <mg>
       <tg>
@@ -36873,7 +36873,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">iga_1</l>
+      <l pos="N" hom="1">iga</l>
     </lg>
     <mg>
       <tg>
@@ -36891,7 +36891,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Det">iga_2</l>
+      <l pos="Det" hom="2">iga</l>
     </lg>
     <mg>
       <tg>
@@ -37920,7 +37920,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">ilm_1</l>
+      <l pos="N" hom="1">ilm</l>
     </lg>
     <mg>
       <tg>
@@ -37942,7 +37942,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">ilm_2</l>
+      <l pos="N" hom="2">ilm</l>
     </lg>
     <mg>
       <tg>
@@ -38875,7 +38875,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">ind_1</l>
+      <l pos="N" hom="1">ind</l>
     </lg>
     <mg>
       <tg>
@@ -38889,7 +38889,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">ind_2</l>
+      <l pos="N" hom="2">ind</l>
     </lg>
     <mg>
       <tg>
@@ -40182,7 +40182,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>ise_1</l>
+      <l hom="1">ise</l>
     </lg>
     <mg>
       <tg>
@@ -40230,7 +40230,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>ise_2</l>
+      <l hom="2">ise</l>
     </lg>
     <mg>
       <tg>
@@ -41842,7 +41842,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">jaht_1</l>
+      <l pos="N" hom="1">jaht</l>
     </lg>
     <mg>
       <tg>
@@ -41856,7 +41856,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">jaht_2</l>
+      <l pos="N" hom="2">jaht</l>
     </lg>
     <mg>
       <tg>
@@ -42429,7 +42429,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">jalus_1</l>
+      <l pos="N" hom="1">jalus</l>
     </lg>
     <mg>
       <tg>
@@ -42439,7 +42439,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>jalus_2</l>
+      <l hom="2">jalus</l>
     </lg>
     <mg>
       <tg>
@@ -43471,7 +43471,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">jootma_1</l>
+      <l pos="V" hom="1">jootma</l>
     </lg>
     <mg>
       <tg>
@@ -43485,7 +43485,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">jootma_2</l>
+      <l pos="V" hom="2">jootma</l>
     </lg>
     <mg>
       <tg>
@@ -43656,7 +43656,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">jube_1</l>
+      <l pos="A" hom="1">jube</l>
     </lg>
     <mg>
       <tg>
@@ -43671,7 +43671,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">jube_2</l>
+      <l pos="A" hom="2">jube</l>
     </lg>
     <mg>
       <tg>
@@ -43906,7 +43906,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">juht_1</l>
+      <l pos="N" hom="1">juht</l>
     </lg>
     <mg>
       <tg>
@@ -43946,7 +43946,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">juht_2</l>
+      <l pos="N" hom="2">juht</l>
     </lg>
     <mg>
       <tg>
@@ -44767,7 +44767,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">jutt_1</l>
+      <l pos="AN" hom="1">jutt</l>
     </lg>
     <mg>
       <tg>
@@ -44786,7 +44786,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">jutt_2</l>
+      <l pos="AN" hom="2">jutt</l>
     </lg>
     <mg>
       <tg>
@@ -48128,7 +48128,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kaader_1</l>
+      <l pos="N" hom="1">kaader</l>
     </lg>
     <mg>
       <tg>
@@ -48143,7 +48143,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kaader_2</l>
+      <l pos="AN" hom="2">kaader</l>
     </lg>
     <mg>
       <tg>
@@ -48201,12 +48201,12 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kaal_1</l>
+      <l pos="AN" hom="1">kaal</l>
     </lg>
   </e>
   <e>
     <lg>
-      <l pos="N">kaal_2</l>
+      <l pos="N" hom="2">kaal</l>
     </lg>
     <mg>
       <tg>
@@ -48628,7 +48628,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kaart_1</l>
+      <l pos="N" hom="1">kaart</l>
     </lg>
     <mg>
       <tg>
@@ -48654,7 +48654,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kaart_2</l>
+      <l pos="AN" hom="2">kaart</l>
     </lg>
     <mg>
       <tg>
@@ -48737,7 +48737,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kaasa_1</l>
+      <l pos="AN" hom="1">kaasa</l>
     </lg>
     <mg>
       <tg>
@@ -48747,7 +48747,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>kaasa_2</l>
+      <l hom="2">kaasa</l>
     </lg>
     <mg>
       <tg>
@@ -49935,7 +49935,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kagu_1</l>
+      <l pos="N" hom="1">kagu</l>
     </lg>
     <mg>
       <tg>
@@ -49945,7 +49945,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">kagu-_2</l>
+      <l pos="A" hom="2">kagu-</l>
     </lg>
     <mg>
       <tg>
@@ -51187,7 +51187,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kaitse_1</l>
+      <l pos="N" hom="1">kaitse</l>
     </lg>
     <mg>
       <tg>
@@ -51197,7 +51197,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kaitse_2</l>
+      <l pos="N" hom="2">kaitse</l>
     </lg>
     <mg>
       <tg>
@@ -51478,7 +51478,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kakk_1</l>
+      <l pos="N" hom="1">kakk</l>
     </lg>
     <mg>
       <tg>
@@ -51488,7 +51488,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kakk_2</l>
+      <l pos="AN" hom="2">kakk</l>
     </lg>
     <mg>
       <tg>
@@ -53187,7 +53187,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kang_1</l>
+      <l pos="AN" hom="1">kang</l>
     </lg>
     <mg>
       <tg>
@@ -53212,7 +53212,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kang_2</l>
+      <l pos="AN" hom="2">kang</l>
     </lg>
     <mg>
       <tg>
@@ -53415,7 +53415,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kangur_1</l>
+      <l pos="N" hom="1">kangur</l>
     </lg>
     <mg>
       <tg>
@@ -53425,7 +53425,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kangur_2</l>
+      <l pos="N" hom="2">kangur</l>
     </lg>
     <mg>
       <tg>
@@ -53469,7 +53469,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kann_1</l>
+      <l pos="AN" hom="1">kann</l>
     </lg>
     <mg>
       <tg>
@@ -53484,7 +53484,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kann_2</l>
+      <l pos="N" hom="2">kann</l>
     </lg>
     <mg>
       <tg>
@@ -53996,7 +53996,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kapp_1</l>
+      <l pos="AN" hom="1">kapp</l>
     </lg>
     <mg>
       <tg>
@@ -54011,7 +54011,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kapp_2</l>
+      <l pos="N" hom="2">kapp</l>
     </lg>
     <mg>
       <tg>
@@ -54405,7 +54405,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kari_1</l>
+      <l pos="N" hom="1">kari</l>
     </lg>
     <mg>
       <tg>
@@ -54419,7 +54419,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kari_2</l>
+      <l pos="N" hom="2">kari</l>
     </lg>
     <mg>
       <tg>
@@ -54633,7 +54633,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">karjatama_1</l>
+      <l pos="V" hom="1">karjatama</l>
     </lg>
     <mg>
       <tg>
@@ -54643,7 +54643,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">karjatama_2</l>
+      <l pos="V" hom="2">karjatama</l>
     </lg>
     <mg>
       <tg>
@@ -54735,7 +54735,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">karjäär_1</l>
+      <l pos="N" hom="1">karjäär</l>
     </lg>
     <mg>
       <tg>
@@ -54745,7 +54745,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">karjäär_2</l>
+      <l pos="AN" hom="2">karjäär</l>
     </lg>
     <mg>
       <tg>
@@ -54789,7 +54789,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">karm_1</l>
+      <l pos="N" hom="1">karm</l>
     </lg>
     <mg>
       <tg>
@@ -54799,7 +54799,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">karm_2</l>
+      <l pos="AN" hom="2">karm</l>
     </lg>
     <mg>
       <tg>
@@ -54848,7 +54848,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">karp_1</l>
+      <l pos="AN" hom="1">karp</l>
     </lg>
     <mg>
       <tg>
@@ -54863,7 +54863,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">karp_2</l>
+      <l pos="N" hom="2">karp</l>
     </lg>
     <mg>
       <tg>
@@ -55727,7 +55727,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kast_1</l>
+      <l pos="N" hom="1">kast</l>
     </lg>
     <mg>
       <tg>
@@ -55741,7 +55741,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kast_2</l>
+      <l pos="AN" hom="2">kast</l>
     </lg>
     <mg>
       <tg>
@@ -55761,7 +55761,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kaste_1</l>
+      <l pos="N" hom="1">kaste</l>
     </lg>
     <mg>
       <tg>
@@ -55775,7 +55775,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kaste_2</l>
+      <l pos="N" hom="2">kaste</l>
     </lg>
     <mg>
       <tg>
@@ -57538,7 +57538,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>kaunis_1</l>
+      <l hom="1">kaunis</l>
     </lg>
     <mg>
       <tg>
@@ -57557,7 +57557,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>kaunis_2</l>
+      <l hom="2">kaunis</l>
     </lg>
     <mg>
       <tg>
@@ -58167,7 +58167,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">keel_1</l>
+      <l pos="N" hom="1">keel</l>
     </lg>
     <mg>
       <tg>
@@ -58189,7 +58189,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">keel_2</l>
+      <l pos="N" hom="2">keel</l>
     </lg>
     <mg>
       <tg>
@@ -58215,7 +58215,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">keel_3</l>
+      <l pos="AN" hom="3">keel</l>
     </lg>
     <mg>
       <tg>
@@ -61342,7 +61342,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kiil_1</l>
+      <l pos="N" hom="1">kiil</l>
     </lg>
     <mg>
       <tg>
@@ -61352,7 +61352,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kiil_2</l>
+      <l pos="AN" hom="2">kiil</l>
     </lg>
     <mg>
       <tg>
@@ -61362,7 +61362,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kiil_3</l>
+      <l pos="N" hom="3">kiil</l>
     </lg>
     <mg>
       <tg>
@@ -61481,7 +61481,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kiir_1</l>
+      <l pos="AN" hom="1">kiir</l>
     </lg>
     <mg>
       <tg>
@@ -61491,7 +61491,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>kiir-_2</l>
+      <l hom="2">kiir-</l>
     </lg>
     <mg>
       <tg>
@@ -61918,7 +61918,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">kiivas_1</l>
+      <l pos="A" hom="1">kiivas</l>
     </lg>
     <mg>
       <tg>
@@ -61928,7 +61928,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">kiivas_2</l>
+      <l pos="A" hom="2">kiivas</l>
     </lg>
     <mg>
       <tg>
@@ -61938,7 +61938,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Adv">kiivas_3</l>
+      <l pos="Adv" hom="3">kiivas</l>
     </lg>
     <mg>
       <tg>
@@ -62096,7 +62096,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kile_1</l>
+      <l pos="N" hom="1">kile</l>
     </lg>
     <mg>
       <tg>
@@ -62120,7 +62120,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kile_2</l>
+      <l pos="AN" hom="2">kile</l>
     </lg>
     <mg>
       <tg>
@@ -65832,7 +65832,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kogu_1</l>
+      <l pos="AN" hom="1">kogu</l>
     </lg>
     <mg>
       <tg>
@@ -65861,7 +65861,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">kogu_2</l>
+      <l pos="A" hom="2">kogu</l>
     </lg>
     <mg>
       <tg>
@@ -66635,7 +66635,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>kohus_1</l>
+      <l hom="1">kohus</l>
     </lg>
     <mg>
       <tg>
@@ -66657,7 +66657,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kohus_2</l>
+      <l pos="N" hom="2">kohus</l>
     </lg>
     <mg>
       <tg>
@@ -66850,7 +66850,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">koi_1</l>
+      <l pos="N" hom="1">koi</l>
     </lg>
     <mg>
       <tg>
@@ -66860,7 +66860,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">koi_2</l>
+      <l pos="AN" hom="2">koi</l>
     </lg>
     <mg>
       <tg>
@@ -66874,7 +66874,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">koi_3</l>
+      <l pos="N" hom="3">koi</l>
     </lg>
     <mg>
       <tg>
@@ -67362,7 +67362,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">kole_1</l>
+      <l pos="A" hom="1">kole</l>
     </lg>
     <mg>
       <tg>
@@ -67377,7 +67377,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">kole_2</l>
+      <l pos="A" hom="2">kole</l>
     </lg>
     <mg>
       <tg>
@@ -69198,7 +69198,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">konts_1</l>
+      <l pos="AN" hom="1">konts</l>
     </lg>
     <mg>
       <tg>
@@ -69208,7 +69208,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">konts_2</l>
+      <l pos="N" hom="2">konts</l>
     </lg>
     <mg>
       <tg>
@@ -69371,7 +69371,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kook_1</l>
+      <l pos="N" hom="1">kook</l>
     </lg>
     <mg>
       <tg>
@@ -69385,7 +69385,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kook_2</l>
+      <l pos="AN" hom="2">kook</l>
     </lg>
     <mg>
       <tg>
@@ -69794,7 +69794,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">koor_1</l>
+      <l pos="AN" hom="1">koor</l>
     </lg>
     <mg>
       <tg>
@@ -69821,7 +69821,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">koor_2</l>
+      <l pos="N" hom="2">koor</l>
     </lg>
     <mg>
       <tg>
@@ -70837,7 +70837,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">korp_1</l>
+      <l pos="AN" hom="1">korp</l>
     </lg>
     <mg>
       <tg>
@@ -70847,7 +70847,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">korp_2</l>
+      <l pos="AN" hom="2">korp</l>
     </lg>
     <mg>
       <tg>
@@ -72606,7 +72606,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kross_1</l>
+      <l pos="N" hom="1">kross</l>
     </lg>
     <mg>
       <tg>
@@ -72620,7 +72620,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kross_2</l>
+      <l pos="AN" hom="2">kross</l>
     </lg>
     <mg>
       <tg>
@@ -72709,7 +72709,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kruus_1</l>
+      <l pos="N" hom="1">kruus</l>
     </lg>
     <mg>
       <tg>
@@ -72727,7 +72727,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kruus_2</l>
+      <l pos="N" hom="2">kruus</l>
     </lg>
     <mg>
       <tg>
@@ -73700,7 +73700,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">kukkuma_1</l>
+      <l pos="V" hom="1">kukkuma</l>
     </lg>
     <mg>
       <tg>
@@ -73726,7 +73726,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">kukkuma_2</l>
+      <l pos="V" hom="2">kukkuma</l>
     </lg>
     <mg>
       <tg>
@@ -74130,7 +74130,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kulu_1</l>
+      <l pos="N" hom="1">kulu</l>
     </lg>
     <mg>
       <tg>
@@ -74148,7 +74148,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kulu_2</l>
+      <l pos="AN" hom="2">kulu</l>
     </lg>
     <mg>
       <tg>
@@ -74351,7 +74351,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kumm_1</l>
+      <l pos="N" hom="1">kumm</l>
     </lg>
     <mg>
       <tg>
@@ -74380,7 +74380,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kumm_2</l>
+      <l pos="AN" hom="2">kumm</l>
     </lg>
     <mg>
       <tg>
@@ -75008,7 +75008,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">kurd_1</l>
+      <l pos="AN" hom="1">kurd</l>
     </lg>
     <mg>
       <tg>
@@ -75023,7 +75023,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kurd_2</l>
+      <l pos="N" hom="2">kurd</l>
     </lg>
     <mg>
       <tg>
@@ -75276,7 +75276,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kurk_1</l>
+      <l pos="N" hom="1">kurk</l>
     </lg>
     <mg>
       <tg>
@@ -75286,7 +75286,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kurk_2</l>
+      <l pos="N" hom="2">kurk</l>
     </lg>
     <mg>
       <tg>
@@ -75319,7 +75319,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">kurnama_1</l>
+      <l pos="V" hom="1">kurnama</l>
     </lg>
     <mg>
       <tg>
@@ -75338,7 +75338,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">kurnama_2</l>
+      <l pos="V" hom="2">kurnama</l>
     </lg>
     <mg>
       <tg>
@@ -75373,7 +75373,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kurss_1</l>
+      <l pos="N" hom="1">kurss</l>
     </lg>
     <mg>
       <tg>
@@ -75387,7 +75387,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kurss_2</l>
+      <l pos="N" hom="2">kurss</l>
     </lg>
     <mg>
       <tg>
@@ -76542,7 +76542,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kuur_1</l>
+      <l pos="N" hom="1">kuur</l>
     </lg>
     <mg>
       <tg>
@@ -76557,7 +76557,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kuur_2</l>
+      <l pos="N" hom="2">kuur</l>
     </lg>
     <mg>
       <tg>
@@ -77108,7 +77108,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>kõik_1</l>
+      <l hom="1">kõik</l>
     </lg>
     <mg>
       <tg>
@@ -77126,7 +77126,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>kõik_2</l>
+      <l hom="2">kõik</l>
     </lg>
     <mg>
       <tg>
@@ -77592,7 +77592,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kõrb_1</l>
+      <l pos="N" hom="1">kõrb</l>
     </lg>
     <mg>
       <tg>
@@ -77602,7 +77602,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">kõrb_2</l>
+      <l pos="N" hom="2">kõrb</l>
     </lg>
     <mg>
       <tg>
@@ -80205,7 +80205,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">käärima_1</l>
+      <l pos="V" hom="1">käärima</l>
     </lg>
     <mg>
       <tg>
@@ -80219,7 +80219,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">käärima_2</l>
+      <l pos="V" hom="2">käärima</l>
     </lg>
     <mg>
       <tg>
@@ -82081,7 +82081,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">laadima_1</l>
+      <l pos="V" hom="1">laadima</l>
     </lg>
     <mg>
       <tg>
@@ -82101,7 +82101,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">laadima_2</l>
+      <l pos="V" hom="2">laadima</l>
     </lg>
     <mg>
       <tg>
@@ -82150,7 +82150,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">laager_1</l>
+      <l pos="N" hom="1">laager</l>
     </lg>
     <mg>
       <tg>
@@ -82164,7 +82164,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">laager_2</l>
+      <l pos="N" hom="2">laager</l>
     </lg>
     <mg>
       <tg>
@@ -83860,7 +83860,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">lahus_1</l>
+      <l pos="N" hom="1">lahus</l>
     </lg>
     <mg>
       <tg>
@@ -83870,7 +83870,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>lahus_2</l>
+      <l hom="2">lahus</l>
     </lg>
     <mg>
       <tg>
@@ -84661,7 +84661,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">lakk_1</l>
+      <l pos="AN" hom="1">lakk</l>
     </lg>
     <mg>
       <tg>
@@ -84676,7 +84676,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">lakk_2</l>
+      <l pos="N" hom="2">lakk</l>
     </lg>
     <mg>
       <tg>
@@ -84691,7 +84691,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">lakk_3</l>
+      <l pos="N" hom="3">lakk</l>
     </lg>
     <mg>
       <tg>
@@ -88711,7 +88711,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">lest_1</l>
+      <l pos="N" hom="1">lest</l>
     </lg>
     <mg>
       <tg>
@@ -88726,7 +88726,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">lest_2</l>
+      <l pos="AN" hom="2">lest</l>
     </lg>
     <mg>
       <tg>
@@ -89857,7 +89857,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>liiga_1</l>
+      <l hom="1">liiga</l>
     </lg>
     <mg>
       <tg>
@@ -89876,7 +89876,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>liiga_2</l>
+      <l hom="2">liiga</l>
     </lg>
     <mg>
       <tg>
@@ -89893,7 +89893,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">liiga_3</l>
+      <l pos="N" hom="3">liiga</l>
     </lg>
     <mg>
       <tg>
@@ -90764,7 +90764,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">liivatee_1</l>
+      <l pos="AN" hom="1">liivatee</l>
     </lg>
     <mg>
       <tg>
@@ -90774,7 +90774,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">liivatee_2</l>
+      <l pos="N" hom="2">liivatee</l>
     </lg>
     <mg>
       <tg>
@@ -91646,7 +91646,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">lipp_1</l>
+      <l pos="N" hom="1">lipp</l>
     </lg>
     <mg>
       <tg>
@@ -91665,7 +91665,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">lipp_2</l>
+      <l pos="N" hom="2">lipp</l>
     </lg>
     <mg>
       <tg>
@@ -91694,7 +91694,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">lips_1</l>
+      <l pos="N" hom="1">lips</l>
     </lg>
     <mg>
       <tg>
@@ -91708,7 +91708,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">lips_2</l>
+      <l pos="AN" hom="2">lips</l>
     </lg>
     <mg>
       <tg>
@@ -93318,7 +93318,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">looja_1</l>
+      <l pos="N" hom="1">looja</l>
     </lg>
     <mg>
       <tg>
@@ -93328,7 +93328,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>looja_2</l>
+      <l hom="2">looja</l>
     </lg>
     <mg>
       <tg>
@@ -93389,7 +93389,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">loom_1</l>
+      <l pos="AN" hom="1">loom</l>
     </lg>
     <mg>
       <tg>
@@ -93399,7 +93399,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">loom_2</l>
+      <l pos="N" hom="2">loom</l>
     </lg>
     <mg>
       <tg>
@@ -93729,7 +93729,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">loomus_1</l>
+      <l pos="N" hom="1">loomus</l>
     </lg>
     <mg>
       <tg>
@@ -93744,7 +93744,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">loomus_2</l>
+      <l pos="N" hom="2">loomus</l>
     </lg>
     <mg>
       <tg>
@@ -95975,7 +95975,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">lõhe_1</l>
+      <l pos="N" hom="1">lõhe</l>
     </lg>
     <mg>
       <tg>
@@ -95985,7 +95985,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">lõhe_2</l>
+      <l pos="N" hom="2">lõhe</l>
     </lg>
     <mg>
       <tg>
@@ -96373,7 +96373,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">lõikuma_1</l>
+      <l pos="V" hom="1">lõikuma</l>
     </lg>
     <mg>
       <tg>
@@ -96392,7 +96392,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">lõikuma_2</l>
+      <l pos="V" hom="2">lõikuma</l>
     </lg>
     <mg>
       <tg>
@@ -98610,7 +98610,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">lööv_1</l>
+      <l pos="A" hom="1">lööv</l>
     </lg>
     <mg>
       <tg>
@@ -98625,7 +98625,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">lööv_2</l>
+      <l pos="N" hom="2">lööv</l>
     </lg>
     <mg>
       <tg>
@@ -101426,7 +101426,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">maine_1</l>
+      <l pos="N" hom="1">maine</l>
     </lg>
     <mg>
       <tg>
@@ -101440,7 +101440,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">maine_2</l>
+      <l pos="A" hom="2">maine</l>
     </lg>
     <mg>
       <tg>
@@ -102169,7 +102169,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">maks_1</l>
+      <l pos="N" hom="1">maks</l>
     </lg>
     <mg>
       <tg>
@@ -102179,7 +102179,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">maks_2</l>
+      <l pos="N" hom="2">maks</l>
     </lg>
     <mg>
       <tg>
@@ -102994,7 +102994,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">mansi_1</l>
+      <l pos="AN" hom="1">mansi</l>
     </lg>
     <mg>
       <tg>
@@ -103004,7 +103004,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>mansi_2</l>
+      <l hom="2">mansi</l>
     </lg>
     <mg>
       <tg>
@@ -103213,7 +103213,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">mari_1</l>
+      <l pos="N" hom="1">mari</l>
     </lg>
     <mg>
       <tg>
@@ -103236,7 +103236,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">mari_2</l>
+      <l pos="AN" hom="2">mari</l>
     </lg>
     <mg>
       <tg>
@@ -103246,7 +103246,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">mari_3</l>
+      <l pos="A" hom="3">mari</l>
     </lg>
     <mg>
       <tg>
@@ -103314,7 +103314,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">mark_1</l>
+      <l pos="N" hom="1">mark</l>
     </lg>
     <mg>
       <tg>
@@ -103324,7 +103324,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">mark_2</l>
+      <l pos="N" hom="2">mark</l>
     </lg>
     <mg>
       <tg>
@@ -103472,7 +103472,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">marss_1</l>
+      <l pos="N" hom="1">marss</l>
     </lg>
     <mg>
       <tg>
@@ -103482,7 +103482,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>marss_2</l>
+      <l hom="2">marss</l>
     </lg>
     <mg>
       <tg>
@@ -103522,7 +103522,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">maru_1</l>
+      <l pos="N" hom="1">maru</l>
     </lg>
     <mg>
       <tg>
@@ -103550,7 +103550,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">maru_2</l>
+      <l pos="AN" hom="2">maru</l>
     </lg>
     <mg>
       <tg>
@@ -103569,7 +103569,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>maru_3</l>
+      <l hom="3">maru</l>
     </lg>
     <mg>
       <tg>
@@ -104211,7 +104211,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">mats_1</l>
+      <l pos="N" hom="1">mats</l>
     </lg>
     <mg>
       <tg>
@@ -104221,7 +104221,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">mats_2</l>
+      <l pos="N" hom="2">mats</l>
     </lg>
     <mg>
       <tg>
@@ -104276,7 +104276,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">matt_1</l>
+      <l pos="N" hom="1">matt</l>
     </lg>
     <mg>
       <tg>
@@ -104286,7 +104286,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">matt_2</l>
+      <l pos="AN" hom="2">matt</l>
     </lg>
     <mg>
       <tg>
@@ -104296,7 +104296,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">matt_3</l>
+      <l pos="AN" hom="3">matt</l>
     </lg>
     <mg>
       <tg>
@@ -107134,7 +107134,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Pron">mina_1</l>
+      <l pos="Pron" hom="1">mina</l>
     </lg>
     <mg>
       <tg>
@@ -107168,7 +107168,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">mina_2</l>
+      <l pos="AN" hom="2">mina</l>
     </lg>
     <mg>
       <tg>
@@ -108533,7 +108533,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">moon_1</l>
+      <l pos="N" hom="1">moon</l>
     </lg>
     <mg>
       <tg>
@@ -108543,7 +108543,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">moon_2</l>
+      <l pos="N" hom="2">moon</l>
     </lg>
     <mg>
       <tg>
@@ -109391,7 +109391,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">mulk_1</l>
+      <l pos="N" hom="1">mulk</l>
     </lg>
     <mg>
       <tg>
@@ -109401,7 +109401,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">mulk_2</l>
+      <l pos="AN" hom="2">mulk</l>
     </lg>
     <mg>
       <tg>
@@ -109851,7 +109851,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">mure_1</l>
+      <l pos="N" hom="1">mure</l>
     </lg>
     <mg>
       <tg>
@@ -109870,7 +109870,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">mure_2</l>
+      <l pos="A" hom="2">mure</l>
     </lg>
     <mg>
       <tg>
@@ -110392,7 +110392,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">muul_1</l>
+      <l pos="N" hom="1">muul</l>
     </lg>
     <mg>
       <tg>
@@ -110402,7 +110402,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">muul_2</l>
+      <l pos="N" hom="2">muul</l>
     </lg>
     <mg>
       <tg>
@@ -112682,7 +112682,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">märge_1</l>
+      <l pos="N" hom="1">märge</l>
     </lg>
     <mg>
       <tg>
@@ -112696,7 +112696,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">märge_2</l>
+      <l pos="N" hom="2">märge</l>
     </lg>
     <mg>
       <tg>
@@ -113770,7 +113770,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">münt_1</l>
+      <l pos="N" hom="1">münt</l>
     </lg>
     <mg>
       <tg>
@@ -113780,7 +113780,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">münt_2</l>
+      <l pos="AN" hom="2">münt</l>
     </lg>
     <mg>
       <tg>
@@ -114315,7 +114315,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">nael_1</l>
+      <l pos="N" hom="1">nael</l>
     </lg>
     <mg>
       <tg>
@@ -114329,7 +114329,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">nael_2</l>
+      <l pos="N" hom="2">nael</l>
     </lg>
     <mg>
       <tg>
@@ -115252,7 +115252,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">napp_1</l>
+      <l pos="AN" hom="1">napp</l>
     </lg>
     <mg>
       <tg>
@@ -115266,7 +115266,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">napp_2</l>
+      <l pos="N" hom="2">napp</l>
     </lg>
     <mg>
       <tg>
@@ -116249,7 +116249,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>nii_1</l>
+      <l hom="1">nii</l>
     </lg>
     <mg>
       <tg>
@@ -116281,7 +116281,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>nii_2</l>
+      <l hom="2">nii</l>
     </lg>
     <mg>
       <tg>
@@ -116299,7 +116299,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>nii_3</l>
+      <l hom="3">nii</l>
     </lg>
     <mg>
       <tg>
@@ -116597,7 +116597,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">niit_1</l>
+      <l pos="N" hom="1">niit</l>
     </lg>
     <mg>
       <tg>
@@ -116615,7 +116615,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">niit_2</l>
+      <l pos="N" hom="2">niit</l>
     </lg>
     <mg>
       <tg>
@@ -117095,7 +117095,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">nimme_1</l>
+      <l pos="N" hom="1">nimme</l>
     </lg>
     <mg>
       <tg>
@@ -117105,7 +117105,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>nimme_2</l>
+      <l hom="2">nimme</l>
     </lg>
     <mg>
       <tg>
@@ -117906,7 +117906,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">noot_1</l>
+      <l pos="N" hom="1">noot</l>
     </lg>
     <mg>
       <tg>
@@ -117921,7 +117921,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">noot_2</l>
+      <l pos="N" hom="2">noot</l>
     </lg>
     <mg>
       <tg>
@@ -118297,7 +118297,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">nukk_1</l>
+      <l pos="AN" hom="1">nukk</l>
     </lg>
     <mg>
       <tg>
@@ -118312,7 +118312,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">nukk_2</l>
+      <l pos="AN" hom="2">nukk</l>
     </lg>
     <mg>
       <tg>
@@ -118959,7 +118959,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">nutt_1</l>
+      <l pos="N" hom="1">nutt</l>
     </lg>
     <mg>
       <tg>
@@ -118978,7 +118978,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">nutt_2</l>
+      <l pos="N" hom="2">nutt</l>
     </lg>
     <mg>
       <tg>
@@ -119873,7 +119873,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">nõu_1</l>
+      <l pos="N" hom="1">nõu</l>
     </lg>
     <mg>
       <tg>
@@ -119899,7 +119899,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">nõu_2</l>
+      <l pos="N" hom="2">nõu</l>
     </lg>
     <mg>
       <tg>
@@ -120726,7 +120726,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>näit_1</l>
+      <l hom="1">näit</l>
     </lg>
     <mg>
       <tg>
@@ -120739,7 +120739,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">näit_2</l>
+      <l pos="N" hom="2">näit</l>
     </lg>
     <mg>
       <tg>
@@ -122930,7 +122930,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">oim_1</l>
+      <l pos="N" hom="1">oim</l>
     </lg>
     <mg>
       <tg>
@@ -122940,7 +122940,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">oim_2</l>
+      <l pos="AN" hom="2">oim</l>
     </lg>
     <mg>
       <tg>
@@ -123368,7 +123368,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">oktoober_1</l>
+      <l pos="N" hom="1">oktoober</l>
     </lg>
     <mg>
       <tg>
@@ -123386,7 +123386,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">oktoober_2</l>
+      <l pos="AN" hom="2">oktoober</l>
     </lg>
     <mg>
       <tg>
@@ -124102,7 +124102,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">oma_1</l>
+      <l pos="AN" hom="1">oma</l>
     </lg>
     <mg>
       <tg>
@@ -124131,7 +124131,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">oma_2</l>
+      <l pos="A" hom="2">oma</l>
     </lg>
     <mg>
       <tg>
@@ -124170,7 +124170,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Adv">oma_3</l>
+      <l pos="Adv" hom="3">oma</l>
     </lg>
     <mg>
       <tg>
@@ -124184,7 +124184,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>oma_4</l>
+      <l hom="4">oma</l>
     </lg>
     <mg>
       <tg>
@@ -124265,7 +124265,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">omaette_1</l>
+      <l pos="A" hom="1">omaette</l>
     </lg>
     <mg>
       <tg>
@@ -124292,7 +124292,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Adv">omaette_2</l>
+      <l pos="Adv" hom="2">omaette</l>
     </lg>
     <mg>
       <tg>
@@ -128310,7 +128310,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pada_1</l>
+      <l pos="N" hom="1">pada</l>
     </lg>
     <mg>
       <tg>
@@ -128320,7 +128320,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pada_2</l>
+      <l pos="N" hom="2">pada</l>
     </lg>
     <mg>
       <tg>
@@ -129179,7 +129179,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">paik_1</l>
+      <l pos="N" hom="1">paik</l>
     </lg>
     <mg>
       <tg>
@@ -129210,7 +129210,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">paik_2</l>
+      <l pos="N" hom="2">paik</l>
     </lg>
     <mg>
       <tg>
@@ -129683,7 +129683,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">pakk_1</l>
+      <l pos="AN" hom="1">pakk</l>
     </lg>
     <mg>
       <tg>
@@ -129693,7 +129693,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pakk_2</l>
+      <l pos="N" hom="2">pakk</l>
     </lg>
     <mg>
       <tg>
@@ -130179,7 +130179,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>palju_1</l>
+      <l hom="1">palju</l>
     </lg>
     <mg>
       <tg>
@@ -130226,7 +130226,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">palju_2</l>
+      <l pos="AN" hom="2">palju</l>
     </lg>
     <mg>
       <tg>
@@ -130307,7 +130307,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">palk_1</l>
+      <l pos="N" hom="1">palk</l>
     </lg>
     <mg>
       <tg>
@@ -130325,7 +130325,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">palk_2</l>
+      <l pos="N" hom="2">palk</l>
     </lg>
     <mg>
       <tg>
@@ -130355,7 +130355,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pall_1</l>
+      <l pos="N" hom="1">pall</l>
     </lg>
     <mg>
       <tg>
@@ -130373,7 +130373,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">pall_2</l>
+      <l pos="AN" hom="2">pall</l>
     </lg>
     <mg>
       <tg>
@@ -130383,7 +130383,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pall_3</l>
+      <l pos="N" hom="3">pall</l>
     </lg>
     <mg>
       <tg>
@@ -130913,7 +130913,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pank_1</l>
+      <l pos="N" hom="1">pank</l>
     </lg>
     <mg>
       <tg>
@@ -130927,7 +130927,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pank_2</l>
+      <l pos="N" hom="2">pank</l>
     </lg>
     <mg>
       <tg>
@@ -131170,7 +131170,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">papp_1</l>
+      <l pos="AN" hom="1">papp</l>
     </lg>
     <mg>
       <tg>
@@ -131180,7 +131180,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">papp_2</l>
+      <l pos="N" hom="2">papp</l>
     </lg>
     <mg>
       <tg>
@@ -131574,7 +131574,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">parem_1</l>
+      <l pos="AN" hom="1">parem</l>
     </lg>
     <mg>
       <tg>
@@ -131609,7 +131609,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Adv">parem_2</l>
+      <l pos="Adv" hom="2">parem</l>
     </lg>
     <mg>
       <tg>
@@ -132050,7 +132050,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">parv_1</l>
+      <l pos="N" hom="1">parv</l>
     </lg>
     <mg>
       <tg>
@@ -132068,7 +132068,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">parv_2</l>
+      <l pos="N" hom="2">parv</l>
     </lg>
     <mg>
       <tg>
@@ -132403,7 +132403,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">patt_1</l>
+      <l pos="AN" hom="1">patt</l>
     </lg>
     <mg>
       <tg>
@@ -132413,7 +132413,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">patt_2</l>
+      <l pos="N" hom="2">patt</l>
     </lg>
     <mg>
       <tg>
@@ -132555,7 +132555,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pea_1</l>
+      <l pos="N" hom="1">pea</l>
     </lg>
     <mg>
       <tg>
@@ -132599,7 +132599,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Adv">pea_2</l>
+      <l pos="Adv" hom="2">pea</l>
     </lg>
     <mg>
       <tg>
@@ -135135,7 +135135,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>pidama_1</l>
+      <l hom="1">pidama</l>
     </lg>
     <mg>
       <tg>
@@ -135229,7 +135229,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">pidama_2</l>
+      <l pos="V" hom="2">pidama</l>
     </lg>
     <mg>
       <tg>
@@ -135551,7 +135551,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">piht_1</l>
+      <l pos="N" hom="1">piht</l>
     </lg>
     <mg>
       <tg>
@@ -135566,7 +135566,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">piht_2</l>
+      <l pos="AN" hom="2">piht</l>
     </lg>
     <mg>
       <tg>
@@ -136136,7 +136136,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">piiritus_1</l>
+      <l pos="AN" hom="1">piiritus</l>
     </lg>
     <mg>
       <tg>
@@ -136146,7 +136146,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">piiritus_2</l>
+      <l pos="N" hom="2">piiritus</l>
     </lg>
     <mg>
       <tg>
@@ -136937,7 +136937,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">pill_1</l>
+      <l pos="AN" hom="1">pill</l>
     </lg>
     <mg>
       <tg>
@@ -136967,7 +136967,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">pill_2</l>
+      <l pos="AN" hom="2">pill</l>
     </lg>
     <mg>
       <tg>
@@ -136981,7 +136981,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pill_3</l>
+      <l pos="N" hom="3">pill</l>
     </lg>
     <mg>
       <tg>
@@ -137347,7 +137347,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">pind_1</l>
+      <l pos="AN" hom="1">pind</l>
     </lg>
     <mg>
       <tg>
@@ -137380,7 +137380,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pind_2</l>
+      <l pos="N" hom="2">pind</l>
     </lg>
     <mg>
       <tg>
@@ -138065,7 +138065,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">pits_1</l>
+      <l pos="AN" hom="1">pits</l>
     </lg>
     <mg>
       <tg>
@@ -138075,7 +138075,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pits_2</l>
+      <l pos="N" hom="2">pits</l>
     </lg>
     <mg>
       <tg>
@@ -138085,7 +138085,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">pits_3</l>
+      <l pos="AN" hom="3">pits</l>
     </lg>
     <mg>
       <tg>
@@ -138394,7 +138394,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">plank_1</l>
+      <l pos="N" hom="1">plank</l>
     </lg>
     <mg>
       <tg>
@@ -138404,7 +138404,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">plank_2</l>
+      <l pos="N" hom="2">plank</l>
     </lg>
     <mg>
       <tg>
@@ -138419,7 +138419,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">plank_3</l>
+      <l pos="AN" hom="3">plank</l>
     </lg>
     <mg>
       <tg>
@@ -138580,7 +138580,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">plekk_1</l>
+      <l pos="N" hom="1">plekk</l>
     </lg>
     <mg>
       <tg>
@@ -138590,7 +138590,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">plekk_2</l>
+      <l pos="N" hom="2">plekk</l>
     </lg>
     <mg>
       <tg>
@@ -139379,7 +139379,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">pool_1</l>
+      <l pos="AN" hom="1">pool</l>
     </lg>
     <mg>
       <tg>
@@ -139418,7 +139418,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pool_2</l>
+      <l pos="N" hom="2">pool</l>
     </lg>
     <mg>
       <tg>
@@ -139436,7 +139436,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">pool_3</l>
+      <l pos="AN" hom="3">pool</l>
     </lg>
     <mg>
       <tg>
@@ -139446,7 +139446,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>pool_4</l>
+      <l hom="4">pool</l>
     </lg>
     <mg>
       <tg>
@@ -140377,7 +140377,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">post_1</l>
+      <l pos="N" hom="1">post</l>
     </lg>
     <mg>
       <tg>
@@ -140395,7 +140395,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">post_2</l>
+      <l pos="N" hom="2">post</l>
     </lg>
     <mg>
       <tg>
@@ -140405,7 +140405,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">post_3</l>
+      <l pos="N" hom="3">post</l>
     </lg>
     <mg>
       <tg>
@@ -141254,7 +141254,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">priimus_1</l>
+      <l pos="N" hom="1">priimus</l>
     </lg>
     <mg>
       <tg>
@@ -141269,7 +141269,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">priimus_2</l>
+      <l pos="N" hom="2">priimus</l>
     </lg>
     <mg>
       <tg>
@@ -142445,7 +142445,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>pst_1</l>
+      <l hom="1">pst</l>
     </lg>
     <mg>
       <tg>
@@ -142455,7 +142455,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>pst_2</l>
+      <l hom="2">pst</l>
     </lg>
     <mg>
       <tg>
@@ -143735,7 +143735,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">punuma_1</l>
+      <l pos="V" hom="1">punuma</l>
     </lg>
     <mg>
       <tg>
@@ -143749,7 +143749,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">punuma_2</l>
+      <l pos="V" hom="2">punuma</l>
     </lg>
     <mg>
       <tg>
@@ -145016,7 +145016,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">põhi_1</l>
+      <l pos="N" hom="1">põhi</l>
     </lg>
     <mg>
       <tg>
@@ -145034,7 +145034,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">põhi_2</l>
+      <l pos="N" hom="2">põhi</l>
     </lg>
     <mg>
       <tg>
@@ -145058,7 +145058,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">põhi_3</l>
+      <l pos="N" hom="3">põhi</l>
     </lg>
     <mg>
       <tg>
@@ -145295,7 +145295,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">põhjamaa_1</l>
+      <l pos="AN" hom="1">põhjamaa</l>
     </lg>
     <mg>
       <tg>
@@ -145305,7 +145305,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">põhjamaa_2</l>
+      <l pos="A" hom="2">põhjamaa</l>
     </lg>
     <mg>
       <tg>
@@ -148881,7 +148881,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pütt_1</l>
+      <l pos="N" hom="1">pütt</l>
     </lg>
     <mg>
       <tg>
@@ -148900,7 +148900,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">pütt_2</l>
+      <l pos="N" hom="2">pütt</l>
     </lg>
     <mg>
       <tg>
@@ -149900,7 +149900,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">rahu_1</l>
+      <l pos="AN" hom="1">rahu</l>
     </lg>
     <mg>
       <tg>
@@ -149931,7 +149931,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">rahu_2</l>
+      <l pos="AN" hom="2">rahu</l>
     </lg>
     <mg>
       <tg>
@@ -153389,7 +153389,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">reis_1</l>
+      <l pos="N" hom="1">reis</l>
     </lg>
     <mg>
       <tg>
@@ -153399,7 +153399,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">reis_2</l>
+      <l pos="AN" hom="2">reis</l>
     </lg>
     <mg>
       <tg>
@@ -155183,7 +155183,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">riis_1</l>
+      <l pos="N" hom="1">riis</l>
     </lg>
     <mg>
       <tg>
@@ -155193,7 +155193,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">riis_2</l>
+      <l pos="N" hom="2">riis</l>
     </lg>
     <mg>
       <tg>
@@ -156045,7 +156045,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">risti_1</l>
+      <l pos="N" hom="1">risti</l>
     </lg>
     <mg>
       <tg>
@@ -156055,7 +156055,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>risti_2</l>
+      <l hom="2">risti</l>
     </lg>
     <mg>
       <tg>
@@ -156950,7 +156950,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">roog_1</l>
+      <l pos="AN" hom="1">roog</l>
     </lg>
     <mg>
       <tg>
@@ -156964,7 +156964,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">roog_2</l>
+      <l pos="N" hom="2">roog</l>
     </lg>
     <mg>
       <tg>
@@ -157820,7 +157820,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">rumm_1</l>
+      <l pos="N" hom="1">rumm</l>
     </lg>
     <mg>
       <tg>
@@ -157830,7 +157830,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">rumm_2</l>
+      <l pos="N" hom="2">rumm</l>
     </lg>
     <mg>
       <tg>
@@ -159568,7 +159568,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">saadik_1</l>
+      <l pos="N" hom="1">saadik</l>
     </lg>
     <mg>
       <tg>
@@ -159583,7 +159583,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>saadik_2</l>
+      <l hom="2">saadik</l>
     </lg>
     <mg>
       <tg>
@@ -159863,7 +159863,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">saar_1</l>
+      <l pos="N" hom="1">saar</l>
     </lg>
     <mg>
       <tg>
@@ -159881,7 +159881,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">saar_2</l>
+      <l pos="N" hom="2">saar</l>
     </lg>
     <mg>
       <tg>
@@ -161294,7 +161294,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">salk_1</l>
+      <l pos="N" hom="1">salk</l>
     </lg>
     <mg>
       <tg>
@@ -161314,7 +161314,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">salk_2</l>
+      <l pos="AN" hom="2">salk</l>
     </lg>
     <mg>
       <tg>
@@ -161460,7 +161460,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">salv_1</l>
+      <l pos="AN" hom="1">salv</l>
     </lg>
     <mg>
       <tg>
@@ -161470,7 +161470,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">salv_2</l>
+      <l pos="N" hom="2">salv</l>
     </lg>
     <mg>
       <tg>
@@ -162389,7 +162389,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">seade_1</l>
+      <l pos="N" hom="1">seade</l>
     </lg>
     <mg>
       <tg>
@@ -162414,7 +162414,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">seade_2</l>
+      <l pos="AN" hom="2">seade</l>
     </lg>
     <mg>
       <tg>
@@ -163672,7 +163672,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">seis_1</l>
+      <l pos="N" hom="1">seis</l>
     </lg>
     <mg>
       <tg>
@@ -163704,7 +163704,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>seis_2</l>
+      <l hom="2">seis</l>
     </lg>
     <mg>
       <tg>
@@ -165052,7 +165052,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">serv_1</l>
+      <l pos="N" hom="1">serv</l>
     </lg>
     <mg>
       <tg>
@@ -165062,7 +165062,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">serv_2</l>
+      <l pos="AN" hom="2">serv</l>
     </lg>
     <mg>
       <tg>
@@ -165321,7 +165321,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">side_1</l>
+      <l pos="N" hom="1">side</l>
     </lg>
     <mg>
       <tg>
@@ -165345,7 +165345,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">side_2</l>
+      <l pos="N" hom="2">side</l>
     </lg>
     <mg>
       <tg>
@@ -166021,7 +166021,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">siil_1</l>
+      <l pos="N" hom="1">siil</l>
     </lg>
     <mg>
       <tg>
@@ -166031,7 +166031,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">siil_2</l>
+      <l pos="N" hom="2">siil</l>
     </lg>
     <mg>
       <tg>
@@ -166478,7 +166478,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">silm_1</l>
+      <l pos="N" hom="1">silm</l>
     </lg>
     <mg>
       <tg>
@@ -166542,7 +166542,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">silm_2</l>
+      <l pos="N" hom="2">silm</l>
     </lg>
     <mg>
       <tg>
@@ -166901,7 +166901,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">sina_1</l>
+      <l pos="AN" hom="1">sina</l>
     </lg>
     <mg>
       <tg>
@@ -166914,7 +166914,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Pron">sina_2</l>
+      <l pos="Pron" hom="2">sina</l>
     </lg>
     <mg>
       <tg>
@@ -169018,7 +169018,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">sokk_1</l>
+      <l pos="N" hom="1">sokk</l>
     </lg>
     <mg>
       <tg>
@@ -169033,7 +169033,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">sokk_2</l>
+      <l pos="N" hom="2">sokk</l>
     </lg>
     <mg>
       <tg>
@@ -169197,7 +169197,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">soo_1</l>
+      <l pos="N" hom="1">soo</l>
     </lg>
     <mg>
       <tg>
@@ -169211,7 +169211,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>soo_2</l>
+      <l hom="2">soo</l>
     </lg>
     <mg>
       <tg>
@@ -169431,7 +169431,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">sool_1</l>
+      <l pos="AN" hom="1">sool</l>
     </lg>
     <mg>
       <tg>
@@ -169441,7 +169441,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">sool_2</l>
+      <l pos="N" hom="2">sool</l>
     </lg>
     <mg>
       <tg>
@@ -169754,7 +169754,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">soostuma_1</l>
+      <l pos="V" hom="1">soostuma</l>
     </lg>
     <mg>
       <tg>
@@ -169769,7 +169769,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">soostuma_2</l>
+      <l pos="V" hom="2">soostuma</l>
     </lg>
     <mg>
       <tg>
@@ -169930,7 +169930,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">sopp_1</l>
+      <l pos="AN" hom="1">sopp</l>
     </lg>
     <mg>
       <tg>
@@ -169940,7 +169940,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">sopp_2</l>
+      <l pos="AN" hom="2">sopp</l>
     </lg>
     <mg>
       <tg>
@@ -171720,7 +171720,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">sula_1</l>
+      <l pos="A" hom="1">sula</l>
     </lg>
     <mg>
       <tg>
@@ -171739,7 +171739,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">sula_2</l>
+      <l pos="AN" hom="2">sula</l>
     </lg>
     <mg>
       <tg>
@@ -172000,7 +172000,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">sulg_1</l>
+      <l pos="N" hom="1">sulg</l>
     </lg>
     <mg>
       <tg>
@@ -172015,7 +172015,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">sulg_2</l>
+      <l pos="N" hom="2">sulg</l>
     </lg>
     <mg>
       <tg>
@@ -174254,7 +174254,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">sõim_1</l>
+      <l pos="N" hom="1">sõim</l>
     </lg>
     <mg>
       <tg>
@@ -174269,7 +174269,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">sõim_2</l>
+      <l pos="N" hom="2">sõim</l>
     </lg>
     <mg>
       <tg>
@@ -176092,7 +176092,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">sööt_1</l>
+      <l pos="N" hom="1">sööt</l>
     </lg>
     <mg>
       <tg>
@@ -176107,7 +176107,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">sööt_2</l>
+      <l pos="AN" hom="2">sööt</l>
     </lg>
     <mg>
       <tg>
@@ -176121,7 +176121,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">sööt_3</l>
+      <l pos="N" hom="3">sööt</l>
     </lg>
     <mg>
       <tg>
@@ -177123,7 +177123,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">süst_1</l>
+      <l pos="AN" hom="1">süst</l>
     </lg>
     <mg>
       <tg>
@@ -177142,7 +177142,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">süst_2</l>
+      <l pos="N" hom="2">süst</l>
     </lg>
     <mg>
       <tg>
@@ -179602,7 +179602,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tahe_1</l>
+      <l pos="N" hom="1">tahe</l>
     </lg>
     <mg>
       <tg>
@@ -179616,7 +179616,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">tahe_2</l>
+      <l pos="A" hom="2">tahe</l>
     </lg>
     <mg>
       <tg>
@@ -180308,7 +180308,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">taks_1</l>
+      <l pos="AN" hom="1">taks</l>
     </lg>
     <mg>
       <tg>
@@ -180318,7 +180318,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">taks_2</l>
+      <l pos="N" hom="2">taks</l>
     </lg>
     <mg>
       <tg>
@@ -180680,7 +180680,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">tall_1</l>
+      <l pos="AN" hom="1">tall</l>
     </lg>
     <mg>
       <tg>
@@ -180690,7 +180690,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tall_2</l>
+      <l pos="N" hom="2">tall</l>
     </lg>
     <mg>
       <tg>
@@ -181078,7 +181078,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tamm_1</l>
+      <l pos="N" hom="1">tamm</l>
     </lg>
     <mg>
       <tg>
@@ -181088,7 +181088,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tamm_2</l>
+      <l pos="N" hom="2">tamm</l>
     </lg>
     <mg>
       <tg>
@@ -181215,7 +181215,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tank_1</l>
+      <l pos="N" hom="1">tank</l>
     </lg>
     <mg>
       <tg>
@@ -181225,7 +181225,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tank_2</l>
+      <l pos="N" hom="2">tank</l>
     </lg>
     <mg>
       <tg>
@@ -183521,7 +183521,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tee_1</l>
+      <l pos="N" hom="1">tee</l>
     </lg>
     <mg>
       <tg>
@@ -183555,7 +183555,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">tee_2</l>
+      <l pos="AN" hom="2">tee</l>
     </lg>
     <mg>
       <tg>
@@ -184929,7 +184929,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tekk_1</l>
+      <l pos="N" hom="1">tekk</l>
     </lg>
     <mg>
       <tg>
@@ -184948,7 +184948,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">tekk_2</l>
+      <l pos="AN" hom="2">tekk</l>
     </lg>
     <mg>
       <tg>
@@ -185450,7 +185450,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">tellima_1</l>
+      <l pos="V" hom="1">tellima</l>
     </lg>
     <mg>
       <tg>
@@ -185468,7 +185468,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">tellima_2</l>
+      <l pos="V" hom="2">tellima</l>
     </lg>
     <mg>
       <tg>
@@ -185545,7 +185545,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">tellitav_1</l>
+      <l pos="AN" hom="1">tellitav</l>
     </lg>
     <mg>
       <tg>
@@ -185558,7 +185558,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">tellitav_2</l>
+      <l pos="AN" hom="2">tellitav</l>
     </lg>
     <mg>
       <tg>
@@ -185685,7 +185685,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tempel_1</l>
+      <l pos="N" hom="1">tempel</l>
     </lg>
     <mg>
       <tg>
@@ -185695,7 +185695,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tempel_2</l>
+      <l pos="N" hom="2">tempel</l>
     </lg>
     <mg>
       <tg>
@@ -186025,7 +186025,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tera_1</l>
+      <l pos="N" hom="1">tera</l>
     </lg>
     <mg>
       <tg>
@@ -186049,7 +186049,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tera_2</l>
+      <l pos="N" hom="2">tera</l>
     </lg>
     <mg>
       <tg>
@@ -187378,7 +187378,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">till_1</l>
+      <l pos="N" hom="1">till</l>
     </lg>
     <mg>
       <tg>
@@ -187388,7 +187388,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">till_2</l>
+      <l pos="N" hom="2">till</l>
     </lg>
     <mg>
       <tg>
@@ -187574,7 +187574,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tint_1</l>
+      <l pos="N" hom="1">tint</l>
     </lg>
     <mg>
       <tg>
@@ -187584,7 +187584,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">tint_2</l>
+      <l pos="V" hom="2">tint</l>
     </lg>
     <mg>
       <tg>
@@ -187604,7 +187604,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">tinutama_1</l>
+      <l pos="V" hom="1">tinutama</l>
     </lg>
     <mg>
       <tg>
@@ -187619,7 +187619,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="V">tinutama_2</l>
+      <l pos="V" hom="2">tinutama</l>
     </lg>
     <mg>
       <tg>
@@ -187735,7 +187735,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">tirin_1</l>
+      <l pos="AN" hom="1">tirin</l>
     </lg>
     <mg>
       <tg>
@@ -187745,7 +187745,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tirin_2</l>
+      <l pos="N" hom="2">tirin</l>
     </lg>
     <mg>
       <tg>
@@ -188131,7 +188131,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">toime_1</l>
+      <l pos="N" hom="1">toime</l>
     </lg>
     <mg>
       <tg>
@@ -188150,7 +188150,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>toime_2</l>
+      <l hom="2">toime</l>
     </lg>
     <mg>
       <tg>
@@ -188541,7 +188541,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">toll_1</l>
+      <l pos="N" hom="1">toll</l>
     </lg>
     <mg>
       <tg>
@@ -188551,7 +188551,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">toll_2</l>
+      <l pos="N" hom="2">toll</l>
     </lg>
     <mg>
       <tg>
@@ -190477,7 +190477,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">troll_1</l>
+      <l pos="N" hom="1">troll</l>
     </lg>
     <mg>
       <tg>
@@ -190487,7 +190487,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">troll_2</l>
+      <l pos="N" hom="2">troll</l>
     </lg>
     <mg>
       <tg>
@@ -191814,7 +191814,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tuhkur_1</l>
+      <l pos="N" hom="1">tuhkur</l>
     </lg>
     <mg>
       <tg>
@@ -191824,7 +191824,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">tuhkur_2</l>
+      <l pos="AN" hom="2">tuhkur</l>
     </lg>
     <mg>
       <tg>
@@ -192136,7 +192136,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">tukk_1</l>
+      <l pos="AN" hom="1">tukk</l>
     </lg>
     <mg>
       <tg>
@@ -192146,7 +192146,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">tukk_2</l>
+      <l pos="AN" hom="2">tukk</l>
     </lg>
     <mg>
       <tg>
@@ -192161,7 +192161,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tukk_3</l>
+      <l pos="N" hom="3">tukk</l>
     </lg>
     <mg>
       <tg>
@@ -192695,7 +192695,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tulp_1</l>
+      <l pos="N" hom="1">tulp</l>
     </lg>
     <mg>
       <tg>
@@ -192705,7 +192705,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tulp_2</l>
+      <l pos="N" hom="2">tulp</l>
     </lg>
     <mg>
       <tg>
@@ -193872,7 +193872,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tuttav_1</l>
+      <l pos="N" hom="1">tuttav</l>
     </lg>
     <mg>
       <tg>
@@ -193890,7 +193890,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">tuttav_2</l>
+      <l pos="A" hom="2">tuttav</l>
     </lg>
     <mg>
       <tg>
@@ -194335,7 +194335,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tuur_1</l>
+      <l pos="N" hom="1">tuur</l>
     </lg>
     <mg>
       <tg>
@@ -194345,7 +194345,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tuur_2</l>
+      <l pos="N" hom="2">tuur</l>
     </lg>
     <mg>
       <tg>
@@ -194355,7 +194355,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tuur_3</l>
+      <l pos="N" hom="3">tuur</l>
     </lg>
     <mg>
       <tg>
@@ -198075,7 +198075,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">tüll_1</l>
+      <l pos="N" hom="1">tüll</l>
     </lg>
     <mg>
       <tg>
@@ -198085,7 +198085,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">tüll_2</l>
+      <l pos="AN" hom="2">tüll</l>
     </lg>
     <mg>
       <tg>
@@ -198747,7 +198747,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">uim_1</l>
+      <l pos="AN" hom="1">uim</l>
     </lg>
     <mg>
       <tg>
@@ -198757,7 +198757,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">uim_2</l>
+      <l pos="N" hom="2">uim</l>
     </lg>
     <mg>
       <tg>
@@ -199370,7 +199370,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Adv">umbes_1</l>
+      <l pos="Adv" hom="1">umbes</l>
     </lg>
     <mg>
       <tg>
@@ -199385,7 +199385,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>umbes_2</l>
+      <l hom="2">umbes</l>
     </lg>
     <mg>
       <tg>
@@ -202347,7 +202347,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">vahe_1</l>
+      <l pos="N" hom="1">vahe</l>
     </lg>
     <mg>
       <tg>
@@ -202375,7 +202375,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">vahe_2</l>
+      <l pos="A" hom="2">vahe</l>
     </lg>
     <mg>
       <tg>
@@ -202985,7 +202985,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">vaht_1</l>
+      <l pos="N" hom="1">vaht</l>
     </lg>
     <mg>
       <tg>
@@ -202999,7 +202999,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">vaht_2</l>
+      <l pos="N" hom="2">vaht</l>
     </lg>
     <mg>
       <tg>
@@ -204754,7 +204754,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">valu_1</l>
+      <l pos="N" hom="1">valu</l>
     </lg>
     <mg>
       <tg>
@@ -204772,7 +204772,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">valu_2</l>
+      <l pos="AN" hom="2">valu</l>
     </lg>
     <mg>
       <tg>
@@ -205896,7 +205896,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">vara_1</l>
+      <l pos="N" hom="1">vara</l>
     </lg>
     <mg>
       <tg>
@@ -205911,7 +205911,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">vara_2</l>
+      <l pos="A" hom="2">vara</l>
     </lg>
     <mg>
       <tg>
@@ -207746,7 +207746,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">vatt_1</l>
+      <l pos="N" hom="1">vatt</l>
     </lg>
     <mg>
       <tg>
@@ -207761,7 +207761,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">vatt_2</l>
+      <l pos="N" hom="2">vatt</l>
     </lg>
     <mg>
       <tg>
@@ -208181,7 +208181,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">veer_1</l>
+      <l pos="N" hom="1">veer</l>
     </lg>
     <mg>
       <tg>
@@ -208191,7 +208191,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">veer_2</l>
+      <l pos="N" hom="2">veer</l>
     </lg>
     <mg>
       <tg>
@@ -208688,7 +208688,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">vene_1</l>
+      <l pos="N" hom="1">vene</l>
     </lg>
     <mg>
       <tg>
@@ -208698,7 +208698,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">vene_2</l>
+      <l pos="A" hom="2">vene</l>
     </lg>
     <mg>
       <tg>
@@ -210305,7 +210305,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">viil_1</l>
+      <l pos="N" hom="1">viil</l>
     </lg>
     <mg>
       <tg>
@@ -210315,7 +210315,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">viil_2</l>
+      <l pos="N" hom="2">viil</l>
     </lg>
     <mg>
       <tg>
@@ -210658,7 +210658,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">viis_1</l>
+      <l pos="AN" hom="1">viis</l>
     </lg>
     <mg>
       <tg>
@@ -210672,7 +210672,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">viis_2</l>
+      <l pos="AN" hom="2">viis</l>
     </lg>
     <mg>
       <tg>
@@ -210695,7 +210695,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">viis_3</l>
+      <l pos="AN" hom="3">viis</l>
     </lg>
     <mg>
       <tg>
@@ -211066,7 +211066,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">vile_1</l>
+      <l pos="AN" hom="1">vile</l>
     </lg>
     <mg>
       <tg>
@@ -211091,7 +211091,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="A">vile_2</l>
+      <l pos="A" hom="2">vile</l>
     </lg>
     <mg>
       <tg>
@@ -211277,7 +211277,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">vill_1</l>
+      <l pos="N" hom="1">vill</l>
     </lg>
     <mg>
       <tg>
@@ -211287,7 +211287,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">vill_2</l>
+      <l pos="N" hom="2">vill</l>
     </lg>
     <mg>
       <tg>
@@ -211572,7 +211572,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">vinn_1</l>
+      <l pos="N" hom="1">vinn</l>
     </lg>
     <mg>
       <tg>
@@ -211582,7 +211582,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">vinn_2</l>
+      <l pos="N" hom="2">vinn</l>
     </lg>
     <mg>
       <tg>
@@ -212197,7 +212197,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">volt_1</l>
+      <l pos="N" hom="1">volt</l>
     </lg>
     <mg>
       <tg>
@@ -212211,7 +212211,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">volt_2</l>
+      <l pos="N" hom="2">volt</l>
     </lg>
     <mg>
       <tg>
@@ -212468,7 +212468,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">voor_1</l>
+      <l pos="N" hom="1">voor</l>
     </lg>
     <mg>
       <tg>
@@ -212483,7 +212483,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">voor_2</l>
+      <l pos="AN" hom="2">voor</l>
     </lg>
     <mg>
       <tg>
@@ -212805,7 +212805,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">või_1</l>
+      <l pos="N" hom="1">või</l>
     </lg>
     <mg>
       <tg>
@@ -212819,7 +212819,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="CC">või_2</l>
+      <l pos="CC" hom="2">või</l>
     </lg>
     <mg>
       <tg>
@@ -213643,7 +213643,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">võmm_1</l>
+      <l pos="N" hom="1">võmm</l>
     </lg>
     <mg>
       <tg>
@@ -213657,7 +213657,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">võmm_2</l>
+      <l pos="AN" hom="2">võmm</l>
     </lg>
     <mg>
       <tg>
@@ -216137,7 +216137,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">värss_1</l>
+      <l pos="N" hom="1">värss</l>
     </lg>
     <mg>
       <tg>
@@ -216152,7 +216152,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">värss_2</l>
+      <l pos="AN" hom="2">värss</l>
     </lg>
     <mg>
       <tg>
@@ -216392,7 +216392,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">väär_1</l>
+      <l pos="AN" hom="1">väär</l>
     </lg>
     <mg>
       <tg>
@@ -216407,7 +216407,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">väär_2</l>
+      <l pos="AN" hom="2">väär</l>
     </lg>
     <mg>
       <tg>
@@ -217536,7 +217536,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="AN">õige_1</l>
+      <l pos="AN" hom="1">õige</l>
     </lg>
     <mg>
       <tg>
@@ -217558,7 +217558,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>õige_2</l>
+      <l hom="2">õige</l>
     </lg>
     <mg>
       <tg>
@@ -218048,7 +218048,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">õlg_1</l>
+      <l pos="N" hom="1">õlg</l>
     </lg>
     <mg>
       <tg>
@@ -218066,7 +218066,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="N">õlg_2</l>
+      <l pos="N" hom="2">õlg</l>
     </lg>
     <mg>
       <tg>
@@ -219924,7 +219924,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l pos="Adv">ära_1</l>
+      <l pos="Adv" hom="1">ära</l>
     </lg>
     <mg>
       <tg>
@@ -219946,7 +219946,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>ära_2</l>
+      <l hom="2">ära</l>
     </lg>
     <mg>
       <tg>
@@ -219989,7 +219989,7 @@ Source code available at <a>https://github.com/giellalt/dict-est-nob/</a>.</ref>
   </e>
   <e>
     <lg>
-      <l>ära_3</l>
+      <l hom="3">ära</l>
     </lg>
     <mg>
       <tg>
